@@ -59,6 +59,6 @@ void app_main(void)
             gpio_set_level(LED, 0); 
         }
         vTaskDelay(pdMS_TO_TICKS(20));
-    }
+}
 
 }
